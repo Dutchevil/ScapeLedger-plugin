@@ -1,0 +1,321 @@
+{
+  "runelite_version": "1.13.9",
+  "bootstrap_source": "https://static.runelite.net/bootstrap.json",
+  "bootstrap_sha256": "8985af5e353e83045aa6a83f7c9b97d514c81911885626b4ee10aecc01db3e14",
+  "api_runtime_replacement": "Full runelite-api-1.13.9.jar contains all 247 runtime API classes byte-for-byte; required for developer mode.",
+  "windows_64_bit_only": true,
+  "artifacts": [
+    {
+      "file": "aopalliance-1.0.jar",
+      "coordinate": "aopalliance:aopalliance:1.0",
+      "sha256": "0addec670fedcd3f113c5c8091d783280d23f75e3acb841b61a9cdb079376a08",
+      "size": 4467,
+      "source": "https://repo.runelite.net/aopalliance/aopalliance/1.0/aopalliance-1.0.jar",
+      "verification": "RuneLite official bootstrap"
+    },
+    {
+      "file": "autocomplete-3.1.1.jar",
+      "coordinate": "com.fifesoft:autocomplete:3.1.1",
+      "sha256": "c28575ea4256ce6fce57e820fd467b851c2bd4d816c8c51c24699ef832f91f7d",
+      "size": 153177,
+      "source": "https://repo.maven.apache.org/maven2/com/fifesoft/autocomplete/3.1.1/autocomplete-3.1.1.jar",
+      "verification": "Official Maven SHA-256"
+    },
+    {
+      "file": "client-1.13.9.jar",
+      "coordinate": "net.runelite:client:1.13.9",
+      "sha256": "f551c278258489b8a3f2a8b2ba5b2a87a5af143d1f34d94e0e65436648e702f4",
+      "size": 5340989,
+      "source": "https://repo.runelite.net/net/runelite/client/1.13.9/client-1.13.9.jar",
+      "verification": "RuneLite official bootstrap"
+    },
+    {
+      "file": "commons-lang3-3.7.jar",
+      "coordinate": "org.apache.commons:commons-lang3:3.7",
+      "sha256": "6e8dc31e046508d9953c96534edf0c2e0bfe6f468966b5b842b3f87e43b6a847",
+      "size": 499634,
+      "source": "https://repo.runelite.net/org/apache/commons/commons-lang3/3.7/commons-lang3-3.7.jar",
+      "verification": "RuneLite official bootstrap"
+    },
+    {
+      "file": "commons-text-1.2.jar",
+      "coordinate": "org.apache.commons:commons-text:1.2",
+      "sha256": "d4a57bbc1627da7c391308fd0fe910b83170fb66afd117236a5b111d2db1590b",
+      "size": 136544,
+      "source": "https://repo.runelite.net/org/apache/commons/commons-text/1.2/commons-text-1.2.jar",
+      "verification": "RuneLite official bootstrap"
+    },
+    {
+      "file": "discord-1.4.jar",
+      "coordinate": "net.runelite:discord:1.4",
+      "sha256": "6409723fd13496386dfb1335a9794dc0919db6132522f2b7486d6734fc5df6e5",
+      "size": 681590,
+      "source": "https://repo.runelite.net/net/runelite/discord/1.4/discord-1.4.jar",
+      "verification": "RuneLite official bootstrap"
+    },
+    {
+      "file": "flatlaf-3.2.5-rl4.jar",
+      "coordinate": "net.runelite:flatlaf:3.2.5-rl4",
+      "sha256": "c518fa0427c7f6029b115541c0dbcf633fc89a65467f8472c52bb71fe18b559c",
+      "size": 792432,
+      "source": "https://repo.runelite.net/net/runelite/flatlaf/3.2.5-rl4/flatlaf-3.2.5-rl4.jar",
+      "verification": "RuneLite official bootstrap"
+    },
+    {
+      "file": "flatlaf-extras-3.2.5-rl4.jar",
+      "coordinate": "net.runelite:flatlaf-extras:3.2.5-rl4",
+      "sha256": "8ed1c0ecc09bdaf7224e3750bf3fa29266295f902d3ceeaa1380b26c888b761f",
+      "size": 114738,
+      "source": "https://repo.runelite.net/net/runelite/flatlaf-extras/3.2.5-rl4/flatlaf-extras-3.2.5-rl4.jar",
+      "verification": "Official Maven SHA-256"
+    },
+    {
+      "file": "gson-2.8.5.jar",
+      "coordinate": "com.google.code.gson:gson:2.8.5",
+      "sha256": "233a0149fc365c9f6edbd683cfe266b19bdc773be98eabdaf6b3c924b48e7d81",
+      "size": 241622,
+      "source": "https://repo.runelite.net/com/google/code/gson/gson/2.8.5/gson-2.8.5.jar",
+      "verification": "RuneLite official bootstrap"
+    },
+    {
+      "file": "guava-23.2-jre.jar",
+      "coordinate": "com.google.guava:guava:23.2-jre",
+      "sha256": "5be9a7d05ba0ccd74708bc8018ae412255f85843c0b92302e9b9befa6ed52564",
+      "size": 2649860,
+      "source": "https://repo.runelite.net/com/google/guava/guava/23.2-jre/guava-23.2-jre.jar",
+      "verification": "RuneLite official bootstrap"
+    },
+    {
+      "file": "guice-4.1.0-no_aop.jar",
+      "coordinate": "com.google.inject:guice:4.1.0",
+      "sha256": "9264c6931c431e928dc64adc842584d5f57d17b2f3aff29221f2b3fdea673dad",
+      "size": 428603,
+      "source": "https://repo.runelite.net/com/google/inject/guice/4.1.0/guice-4.1.0-no_aop.jar",
+      "verification": "RuneLite official bootstrap"
+    },
+    {
+      "file": "http-api-1.2.28.jar",
+      "coordinate": "net.runelite.arn:http-api:1.2.28",
+      "sha256": "9babfe143f77a37841fe6106f20ba9a6119d51ffd5d132c5e405a339bc673ce7",
+      "size": 35599,
+      "source": "https://repo.runelite.net/net/runelite/arn/http-api/1.2.28/http-api-1.2.28.jar",
+      "verification": "RuneLite official bootstrap"
+    },
+    {
+      "file": "injected-client-1.13.9.jar",
+      "coordinate": "net.runelite:injected-client:1.13.9",
+      "sha256": "f71d1ccce493bdf74c5c3e46eaf8001b0e79cf1701fd3199245c9a0a0921eaf3",
+      "size": 4349105,
+      "source": "https://repo.runelite.net/net/runelite/injected-client/1.13.9/injected-client-1.13.9.jar",
+      "verification": "RuneLite official bootstrap"
+    },
+    {
+      "file": "jagexauth-0.3.jar",
+      "coordinate": "net.runelite:jagexauth:0.3",
+      "sha256": "36048b7c23726906bd2cba4318ab56a4d9d330a7392ce5fd63910379d941ad18",
+      "size": 1045209,
+      "source": "https://repo.runelite.net/net/runelite/jagexauth/0.3/jagexauth-0.3.jar",
+      "verification": "Official Maven artifact"
+    },
+    {
+      "file": "javax.inject-1.jar",
+      "coordinate": "javax.inject:javax.inject:1",
+      "sha256": "91c77044a50c481636c32d916fd89c9118a72195390452c81065080f957de7ff",
+      "size": 2497,
+      "source": "https://repo.runelite.net/javax/inject/javax.inject/1/javax.inject-1.jar",
+      "verification": "RuneLite official bootstrap"
+    },
+    {
+      "file": "jna-5.9.0.jar",
+      "coordinate": "net.java.dev.jna:jna:5.9.0",
+      "sha256": "eafcc780b445434d3c5ae7fa2fb6665de1a7560d537d2c408a8e80cd14d27161",
+      "size": 1729586,
+      "source": "https://repo.runelite.net/net/java/dev/jna/jna/5.9.0/jna-5.9.0.jar",
+      "verification": "RuneLite official bootstrap"
+    },
+    {
+      "file": "jna-platform-5.9.0.jar",
+      "coordinate": "net.java.dev.jna:jna-platform:5.9.0",
+      "sha256": "1903bc6d87f3ab92023957b91f45a9c8eb3515bad030356ce977201e5141b724",
+      "size": 1343236,
+      "source": "https://repo.runelite.net/net/java/dev/jna/jna-platform/5.9.0/jna-platform-5.9.0.jar",
+      "verification": "RuneLite official bootstrap"
+    },
+    {
+      "file": "jopt-simple-5.0.1.jar",
+      "coordinate": "net.sf.jopt-simple:jopt-simple:5.0.1",
+      "sha256": "9f0c8d50fa4b79b6ff1502dbec8502179d6b9497cacbe17a13074001aed537ec",
+      "size": 78826,
+      "source": "https://repo.runelite.net/net/sf/jopt-simple/jopt-simple/5.0.1/jopt-simple-5.0.1.jar",
+      "verification": "RuneLite official bootstrap"
+    },
+    {
+      "file": "jshell-1.13.9.jar",
+      "coordinate": "net.runelite:jshell:1.13.9",
+      "sha256": "33628f0796b13f83d56da6611d682c3799202af6344b75a7914a9fd2333e9b60",
+      "size": 23070,
+      "source": "https://repo.runelite.net/net/runelite/jshell/1.13.9/jshell-1.13.9.jar",
+      "verification": "Official Maven SHA-256"
+    },
+    {
+      "file": "json-20090211.jar",
+      "coordinate": "org.json:json:20090211",
+      "sha256": "055be110a570f9cda3eba8d70a006ff46c77a048bc67868524879211c48b330a",
+      "size": 45944,
+      "source": "https://repo.runelite.net/org/json/json/20090211/json-20090211.jar",
+      "verification": "RuneLite official bootstrap"
+    },
+    {
+      "file": "jsr305-3.0.2.jar",
+      "coordinate": "com.google.code.findbugs:jsr305:3.0.2",
+      "sha256": "766ad2a0783f2687962c8ad74ceecc38a28b9f72a2d085ee438b7813e928d0c7",
+      "size": 19936,
+      "source": "https://repo.runelite.net/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar",
+      "verification": "RuneLite official bootstrap"
+    },
+    {
+      "file": "jsvg-1.2.0.jar",
+      "coordinate": "com.github.weisj:jsvg:1.2.0",
+      "sha256": "912f37d85deaaf5b747700f5bd3761a93b14a5161900e7436cff386b6176118a",
+      "size": 499132,
+      "source": "https://repo.maven.apache.org/maven2/com/github/weisj/jsvg/1.2.0/jsvg-1.2.0.jar",
+      "verification": "Official Maven artifact"
+    },
+    {
+      "file": "logback-classic-1.2.9.jar",
+      "coordinate": "ch.qos.logback:logback-classic:1.2.9",
+      "sha256": "ad745cc243805800d1ebbf5b7deba03b37c95885e6bce71335a73f7d6d0f14ee",
+      "size": 233855,
+      "source": "https://repo.runelite.net/ch/qos/logback/logback-classic/1.2.9/logback-classic-1.2.9.jar",
+      "verification": "RuneLite official bootstrap"
+    },
+    {
+      "file": "logback-core-1.2.9.jar",
+      "coordinate": "ch.qos.logback:logback-core:1.2.9",
+      "sha256": "4a9ef7ed809b1fbc6992bf87d404087c247e7a9766e25bb84377b58ed5c9eb58",
+      "size": 454201,
+      "source": "https://repo.runelite.net/ch/qos/logback/logback-core/1.2.9/logback-core-1.2.9.jar",
+      "verification": "RuneLite official bootstrap"
+    },
+    {
+      "file": "lwjgl-3.3.2-natives-windows-arm64.jar",
+      "coordinate": "org.lwjgl:lwjgl:3.3.2",
+      "sha256": "1575d4e2e789b411b3a193ac04a2c2d53dbc504de80a560578191c1c7d79e5ee",
+      "size": 133200,
+      "source": "https://repo.runelite.net/org/lwjgl/lwjgl/3.3.2/lwjgl-3.3.2-natives-windows-arm64.jar",
+      "verification": "RuneLite official bootstrap"
+    },
+    {
+      "file": "lwjgl-3.3.2-natives-windows.jar",
+      "coordinate": "org.lwjgl:lwjgl:3.3.2",
+      "sha256": "ebc65354b64a33659cc642446dc15c6d62a4bd0ae15c9a6a4a3adbcd71f1f690",
+      "size": 164993,
+      "source": "https://repo.runelite.net/org/lwjgl/lwjgl/3.3.2/lwjgl-3.3.2-natives-windows.jar",
+      "verification": "RuneLite official bootstrap"
+    },
+    {
+      "file": "lwjgl-3.3.2.jar",
+      "coordinate": "org.lwjgl:lwjgl:3.3.2",
+      "sha256": "f8016606e74f3cafd63eae07b1331f903f999c9f40726c838399a144c3809217",
+      "size": 786196,
+      "source": "https://repo.runelite.net/org/lwjgl/lwjgl/3.3.2/lwjgl-3.3.2.jar",
+      "verification": "RuneLite official bootstrap"
+    },
+    {
+      "file": "lwjgl-opencl-3.3.2.jar",
+      "coordinate": "org.lwjgl:lwjgl-opencl:3.3.2",
+      "sha256": "da0392abcea5121f5edd9042012600584ac628f4a18fcf5c1bce60f3f9f6a33a",
+      "size": 238152,
+      "source": "https://repo.runelite.net/org/lwjgl/lwjgl-opencl/3.3.2/lwjgl-opencl-3.3.2.jar",
+      "verification": "RuneLite official bootstrap"
+    },
+    {
+      "file": "lwjgl-opengl-3.3.2-natives-windows-arm64.jar",
+      "coordinate": "org.lwjgl:lwjgl-opengl:3.3.2",
+      "sha256": "f8ab8ceac5a5b3e53f59ef4c717c3d4434cb7fa33969f240489d539f572c33b0",
+      "size": 83132,
+      "source": "https://repo.runelite.net/org/lwjgl/lwjgl-opengl/3.3.2/lwjgl-opengl-3.3.2-natives-windows-arm64.jar",
+      "verification": "RuneLite official bootstrap"
+    },
+    {
+      "file": "lwjgl-opengl-3.3.2-natives-windows.jar",
+      "coordinate": "org.lwjgl:lwjgl-opengl:3.3.2",
+      "sha256": "0275a42f91c6bc5f08bdc1f7c7e263058cc99dbed7c710a025e4ad175e9a0edd",
+      "size": 101530,
+      "source": "https://repo.runelite.net/org/lwjgl/lwjgl-opengl/3.3.2/lwjgl-opengl-3.3.2-natives-windows.jar",
+      "verification": "RuneLite official bootstrap"
+    },
+    {
+      "file": "lwjgl-opengl-3.3.2.jar",
+      "coordinate": "org.lwjgl:lwjgl-opengl:3.3.2",
+      "sha256": "0ebaaf92d306c946ce9d3db25496b9068b7aab782b15966be2544b6a24838038",
+      "size": 928871,
+      "source": "https://repo.runelite.net/org/lwjgl/lwjgl-opengl/3.3.2/lwjgl-opengl-3.3.2.jar",
+      "verification": "RuneLite official bootstrap"
+    },
+    {
+      "file": "okhttp-3.14.9.jar",
+      "coordinate": "com.squareup.okhttp3:okhttp:3.14.9",
+      "sha256": "2570fab55515cbf881d7a4ceef49fc515490bc027057e666776a2832465aeca0",
+      "size": 430488,
+      "source": "https://repo.runelite.net/com/squareup/okhttp3/okhttp/3.14.9/okhttp-3.14.9.jar",
+      "verification": "RuneLite official bootstrap"
+    },
+    {
+      "file": "okio-1.17.2.jar",
+      "coordinate": "com.squareup.okio:okio:1.17.2",
+      "sha256": "f80ce42d2ffac47ad4c47e1d6f980d604d247ceb1a886705cf4581ab0c9fe2b8",
+      "size": 91980,
+      "source": "https://repo.runelite.net/com/squareup/okio/okio/1.17.2/okio-1.17.2.jar",
+      "verification": "RuneLite official bootstrap"
+    },
+    {
+      "file": "protobuf-javalite-3.21.12.jar",
+      "coordinate": "com.google.protobuf:protobuf-javalite:3.21.12",
+      "sha256": "cf678ab3fbc992f4b4654a86c03557c21904d635202b67688fcb2eca442c2d40",
+      "size": 703181,
+      "source": "https://repo.runelite.net/com/google/protobuf/protobuf-javalite/3.21.12/protobuf-javalite-3.21.12.jar",
+      "verification": "RuneLite official bootstrap"
+    },
+    {
+      "file": "rlawt-1.8.jar",
+      "coordinate": "net.runelite:rlawt:1.8",
+      "sha256": "24f9b6d77d8de814a8dacddf9c4e2227da70459375ca72cc961ae81d33eff75a",
+      "size": 237113,
+      "source": "https://repo.runelite.net/net/runelite/rlawt/1.8/rlawt-1.8.jar",
+      "verification": "RuneLite official bootstrap"
+    },
+    {
+      "file": "rlicn-1.1-windows.jar",
+      "coordinate": "net.runelite:rlicn:1.1",
+      "sha256": "6c7627e53af6b1c56f3cff532fc9b9496d93e1cac655ec506c8f01e7608e69ef",
+      "size": 168875,
+      "source": "https://repo.runelite.net/net/runelite/rlicn/1.1/rlicn-1.1-windows.jar",
+      "verification": "RuneLite official bootstrap"
+    },
+    {
+      "file": "rsyntaxtextarea-3.1.2.jar",
+      "coordinate": "com.fifesoft:rsyntaxtextarea:3.1.2",
+      "sha256": "5333ffa1166c54853d784943c5c44326a5e27e1613de2c07819ae12afe207097",
+      "size": 1209918,
+      "source": "https://repo.maven.apache.org/maven2/com/fifesoft/rsyntaxtextarea/3.1.2/rsyntaxtextarea-3.1.2.jar",
+      "verification": "Official Maven artifact"
+    },
+    {
+      "file": "runelite-api-1.13.9.jar",
+      "coordinate": "net.runelite:runelite-api:1.13.9",
+      "sha256": "237f7f144cc23a17ca349639a5da57dab4d23a950a2744389ceb0f8ca3b79f7e",
+      "size": 5526712,
+      "source": "https://repo.runelite.net/net/runelite/runelite-api/1.13.9/runelite-api-1.13.9.jar",
+      "verification": "Official Maven SHA-256"
+    },
+    {
+      "file": "slf4j-api-1.7.25.jar",
+      "coordinate": "org.slf4j:slf4j-api:1.7.25",
+      "sha256": "18c4a0095d5c1da6b817592e767bb23d29dd2f560ad74df75ff3961dbde25b79",
+      "size": 41203,
+      "source": "https://repo.runelite.net/org/slf4j/slf4j-api/1.7.25/slf4j-api-1.7.25.jar",
+      "verification": "RuneLite official bootstrap"
+    }
+  ]
+}
